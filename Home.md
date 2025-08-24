@@ -10,9 +10,9 @@
 
 ## 다운로드
 ### Crow
-1. git clone https://github.com/CrowCpp/Crow.git
-2. cd Crow
-3. mkdir build && cd build
-4. cmake -DCROW_USE_BOOST=ON ..
-5. make
+1. git clone https://github.com/CrowCpp/Crow.git (include에 헤더 파일 다운로드)
+2. Boost 설치 
+* sudo apt install libboost-all-dev
+3. asio 설치 
+* sudo apt install libasio-dev
 
