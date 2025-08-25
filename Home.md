@@ -16,6 +16,9 @@
 3. asio 설치 
 * sudo apt install libasio-dev
 
-### Self-Sign 인증서 생성
+### SSL 사용 
+1. Self-Sign 인증서 생성
 * openssl req -x509 -newkey rsa:2048 -nodes -keyout server.key -out server.crt -days 365
-
+2. SSL 활성화
+* Makefile에 다음과 같이 활성화 
+CFLAGS = -Wall -g -L$(JSONDIR) **-DCROW_ENABLE_SSL**
