@@ -21,4 +21,4 @@
 * openssl req -x509 -newkey rsa:2048 -nodes -keyout server.key -out server.crt -days 365
 2. SSL 활성화
 * Makefile에 다음과 같이 활성화 
-CFLAGS = -Wall -g -L$(JSONDIR) **-DCROW_ENABLE_SSL**
+* CFLAGS = -Wall -g -L$(JSONDIR) **-DCROW_ENABLE_SSL**
