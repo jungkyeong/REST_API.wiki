@@ -16,3 +16,6 @@
 3. asio 설치 
 * sudo apt install libasio-dev
 
+### Self-Sign 인증서 생성
+* openssl req -x509 -newkey rsa:2048 -nodes -keyout server.key -out server.crt -days 365
+
